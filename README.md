@@ -3,11 +3,11 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/Luecria/five-more-minutes-excuse/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/Luecria/five-more-minutes-excuse/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 
-## About the entry
+## The entry
 
-The alarm gets one last negotiation from a sleeper who refuses to abandon a dream where they already have the wealth and rest they are requesting:
+> Five more minutes—I can't leave now; my dreams just reached the part where I'm rich, well rested, and not taking questions from an alarm.
 
-> Five more minutes—I'm rich and well rested in my dream, and I'd like to see how the story ends before I return to being neither.
+A sleeper negotiates with the alarm by treating dream wealth as a pressing legal obligation—and refusing to answer any follow-up questions.
 
 ## Run it
 
